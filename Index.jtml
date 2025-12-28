@@ -1,293 +1,104 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>GOSWAMI IMPORT & EXPORT</title>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <title>Car Driver Job Application</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <style>
-    :root{
-      --blue:#1678d6;
-      --dark-blue:#0f5fa8;
-      --muted:#f4f7fb;
-      --card:#ffffff;
-      --radius:10px;
-      --shadow: 0 6px 18px rgba(13,40,70,0.08);
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      margin: 0;
+      padding: 0;
     }
-    *{box-sizing:border-box}
-    body{
-      margin:0;
-      font-family:"Roboto",system-ui,Arial;
-      background:linear-gradient(180deg,var(--muted),#f9fbfd);
-      color:#1b2b3a;
-      -webkit-font-smoothing:antialiased;
+    .container {
+      max-width: 500px;
+      background: #fff;
+      margin: 30px auto;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
     }
-
-    /* Header */
-    header{
-      background:var(--blue);
-      color:#fff;
-      padding:28px 16px;
-      text-align:center;
-      box-shadow: 0 2px 0 rgba(0,0,0,0.06) inset;
+    h1 {
+      text-align: center;
+      color: #2c3e50;
     }
-    header h1{
-      margin:0;
-      font-size:26px;
-      letter-spacing:1px;
-      font-weight:700;
+    p {
+      text-align: center;
+      color: #555;
     }
-    header p{margin:6px 0 0;font-size:14px;opacity:0.95}
-
-    /* Nav */
-    nav{
-      background:var(--dark-blue);
-      display:flex;
-      justify-content:center;
-      gap:18px;
-      padding:10px 12px;
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 15px;
     }
-    nav a{
-      color:#fff;
-      text-decoration:none;
-      font-weight:600;
-      font-size:14px;
-      padding:8px 12px;
-      border-radius:6px;
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
     }
-    nav a:hover{background:rgba(255,255,255,0.06)}
-
-    .container{
-      max-width:980px;
-      margin:28px auto;
-      padding:0 16px;
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 12px;
+      background: #27ae60;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
     }
-
-    /* Card */
-    .card{
-      background:var(--card);
-      border-radius:var(--radius);
-      padding:22px;
-      box-shadow:var(--shadow);
-      margin-bottom:28px;
-      border:1px solid rgba(15,40,70,0.04);
+    .contact {
+      margin-top: 20px;
+      background: #ecf0f1;
+      padding: 10px;
+      border-radius: 5px;
+      text-align: center;
+      font-size: 14px;
     }
-
-    h2.section-title{
-      color:var(--blue);
-      margin:0 0 12px;
-      font-size:20px;
-      font-weight:700;
-    }
-
-    /* Services list */
-    .services ul{padding-left:18px;margin:8px 0 0}
-    .services li{margin:12px 0;font-weight:600}
-    .services p{margin:6px 0 0;color:#6b7684;font-weight:400}
-
-    /* Forms */
-    form .row{margin-bottom:12px}
-    input[type="text"], input[type="tel"], input[type="email"], select, textarea{
-      width:100%;
-      padding:10px 12px;
-      border-radius:6px;
-      border:1px solid #e1e7ee;
-      background:#fff;
-      font-size:14px;
-      outline:none;
-    }
-    textarea{min-height:60px; resize:vertical}
-    label.small{display:block;font-size:13px;color:#6b7684;margin-bottom:6px}
-
-    .btn{
-      display:inline-block;
-      padding:9px 14px;
-      border-radius:8px;
-      background:var(--blue);
-      color:#fff;
-      text-decoration:none;
-      font-weight:600;
-      border:none;
-      cursor:pointer;
-    }
-    .btn.secondary{
-      background:#0b67b8;
-    }
-    .btn.ghost{
-      background:transparent;color:var(--blue);border:1px solid rgba(20,120,210,0.12)
-    }
-    .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
-
-    /* Two-column layout for larger screens */
-    .grid{
-      display:grid;
-      gap:18px;
-    }
-    @media(min-width:820px){
-      .grid-cols-2{grid-template-columns:1fr 1fr}
-    }
-
-    /* footer */
-    footer{ text-align:center;color:#4d5b6a;font-size:14px;margin:26px 0 60px}
-
-    /* small helper */
-    .muted{color:#6b7684;font-weight:400;font-size:14px}
-    .call-wa{
-      display:inline-flex;align-items:center;gap:8px;padding:8px 12px;border-radius:8px;background:#0a6ed1;color:#fff;text-decoration:none;font-weight:600;
-    }
-
   </style>
 </head>
 <body>
 
-  <header>
-    <h1>GOSWAMI IMPORT &amp; EXPORT</h1>
-    <p>Transport · Vehicle Booking · Driver Hiring Service</p>
-  </header>
+<div class="container">
+  <h1>Car Driver Job Application</h1>
+  <p>Car driver ke liye apply karne ke liye niche form bharein</p>
 
-  <nav>
-    <a href="#booking">Vehicle Booking</a>
-    <a href="#driver">Driver Job</a>
-    <a href="#services">Services</a>
-    <a href="#contact">Contact</a>
-  </nav>
+  <form>
+    <label>Full Name</label>
+    <input type="text" placeholder="Apna naam likhein">
 
-  <main class="container">
-    <!-- Services -->
-    <section id="services" class="card services">
-      <h2 class="section-title">Our Services</h2>
-      <ul>
-        <li>📌 <strong>Vehicle for Goods Delivery</strong>
-          <p>Any type of commercial vehicle available for goods delivery.</p>
-        </li>
-        <li>📌 <strong>Driver Hiring</strong>
-          <p>Drivers can apply here for job opportunities.</p>
-        </li>
-        <li>📌 <strong>Import &amp; Export Support</strong>
-          <p>Goods transport & logistics services across India.</p>
-        </li>
-      </ul>
-    </section>
+    <label>Mobile Number</label>
+    <input type="tel" placeholder="Apna mobile number likhein">
 
-    <div class="grid grid-cols-2">
-      <!-- Booking Form -->
-      <section id="booking" class="card">
-        <h2 class="section-title">Vehicle Booking Form</h2>
-        <form id="bookingForm" onsubmit="handleBooking(event)">
-          <div class="row"><label class="small">Your Name</label><input type="text" id="b_name" required placeholder="Enter name"></div>
-          <div class="row"><label class="small">Phone Number</label><input type="tel" id="b_phone" required placeholder="Enter phone"></div>
-          <div class="row"><label class="small">Pickup Location</label><input type="text" id="b_pickup" required placeholder="Pickup location"></div>
-          <div class="row"><label class="small">Drop Location</label><input type="text" id="b_drop" required placeholder="Drop location"></div>
-          <div class="row">
-            <label class="small">Select Vehicle</label>
-            <select id="b_vehicle" required>
-              <option value="">-- Select Vehicle --</option>
-              <option>Small Truck / Mini Truck</option>
-              <option>Medium Truck</option>
-              <option>Container / Trailer</option>
-              <option>Tempo / Pickup</option>
-            </select>
-          </div>
-          <div class="row"><label class="small">Type of Goods</label><input type="text" id="b_goods" placeholder="e.g. tiles, electronics"></div>
+    <label>Email ID</label>
+    <input type="email" placeholder="Apni email id likhein">
 
-          <div class="actions">
-            <button class="btn" type="submit">Submit Booking</button>
-            <a class="call-wa" href="tel:+917818973331">📞 Call Now</a>
-            <a class="call-wa" style="background:#25D366" target="_blank"
-               href="https://wa.me/917818973331?text=Hello%20Goswami%20Import%20and%20Export%2C%20I%20want%20to%20book%20a%20vehicle.">💬 WhatsApp</a>
-          </div>
-        </form>
-      </section>
+    <label>Driving Experience</label>
+    <select>
+      <option>1 saal se kam</option>
+      <option>1 - 3 saal</option>
+      <option>3 saal se zyada</option>
+    </select>
 
-      <!-- Driver Application -->
-      <section id="driver" class="card">
-        <h2 class="section-title">Driver Job Application</h2>
-        <form id="driverForm" onsubmit="handleDriver(event)">
-          <div class="row"><label class="small">Driver Full Name</label><input type="text" id="d_name" required placeholder="Full name"></div>
-          <div class="row"><label class="small">Phone Number</label><input type="tel" id="d_phone" required placeholder="Phone"></div>
-          <div class="row"><label class="small">Experience (Years)</label><input type="text" id="d_exp" placeholder="e.g. 2"></div>
-          <div class="row"><label class="small">Full Address</label><textarea id="d_address" placeholder="Address"></textarea></div>
-          <div class="row">
-            <label class="small">Select License Type</label>
-            <select id="d_license">
-              <option value="">-- Select License Type --</option>
-              <option>Light Motor Vehicle (LMV)</option>
-              <option>Heavy Vehicle (HT/ MTC)</option>
-              <option>Commercial</option>
-            </select>
-          </div>
+    <label>City</label>
+    <input type="text" placeholder="Shehar ka naam">
 
-          <div class="actions">
-            <button class="btn secondary" type="submit">Submit Application</button>
-            <a class="btn ghost" href="#contact">Contact Us</a>
-          </div>
-        </form>
-      </section>
-    </div>
+    <label>Message</label>
+    <textarea rows="4" placeholder="Koi extra jaankari"></textarea>
 
-    <!-- Contact card -->
-    <section id="contact" class="card">
-      <h2 class="section-title">Contact</h2>
-      <p class="muted">For bookings or jobs, call or message:</p>
-      <p style="margin-top:8px;font-weight:700">Phone: <a href="tel:+917818973331">+91 78189 73331</a></p>
-      <p style="margin-top:6px;font-weight:700">Email: <a href="mailto:goswamimanish03252@gmail.com">goswamimanish03252@gmail.com</a></p>
-      <div style="margin-top:12px">
-        <a class="btn" href="tel:+917818973331">📞 Call</a>
-        <a class="btn" style="background:#25D366;margin-left:8px" target="_blank"
-           href="https://wa.me/917818973331?text=Hello">💬 WhatsApp</a>
-      </div>
-    </section>
+    <button type="submit">Apply Now</button>
+  </form>
 
-  </main>
-
-  <footer>
-    &copy; <span id="year"></span> Goswami Import &amp; Export — All rights reserved
-  </footer>
-
-  <script>
-    // Set current year
-    document.getElementById('year').textContent = new Date().getFullYear();
-
-    // Example: booking submission - opening mailto (you can replace with server API)
-    function handleBooking(e){
-      e.preventDefault();
-      const name = document.getElementById('b_name').value.trim();
-      const phone = document.getElementById('b_phone').value.trim();
-      const pickup = document.getElementById('b_pickup').value.trim();
-      const drop = document.getElementById('b_drop').value.trim();
-      const vehicle = document.getElementById('b_vehicle').value;
-      const goods = document.getElementById('b_goods').value.trim();
-
-      if(!name || !phone || !pickup || !drop || !vehicle){
-        alert('Please fill required fields.');
-        return;
-      }
-
-      // Simple email via mailto - user can replace with server endpoint later
-      const to = 'goswamimanish03252@gmail.com';
-      const subject = encodeURIComponent('New Vehicle Booking from ' + name);
-      const body = encodeURIComponent(
-        `Name: ${name}\nPhone: ${phone}\nPickup: ${pickup}\nDrop: ${drop}\nVehicle: ${vehicle}\nGoods: ${goods}`
-      );
-      window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
-    }
-
-    function handleDriver(e){
-      e.preventDefault();
-      const name = document.getElementById('d_name').value.trim();
-      const phone = document.getElementById('d_phone').value.trim();
-      const exp = document.getElementById('d_exp').value.trim();
-      const address = document.getElementById('d_address').value.trim();
-      const license = document.getElementById('d_license').value;
-
-      if(!name || !phone){ alert('Please provide name and phone.'); return; }
-
-      const to = 'goswamimanish03252@gmail.com';
-      const subject = encodeURIComponent('Driver Application - ' + name);
-      const body = encodeURIComponent(`Name: ${name}\nPhone: ${phone}\nExperience: ${exp}\nAddress: ${address}\nLicense: ${license}`);
-      window.location.href = `mailto:${to}?subject=${subject}&body=${body}`;
-    }
-  </script>
+  <div class="contact">
+    <strong>Contact Details</strong><br><br>
+    📞 Phone: <b>7818973331</b><br>
+    📧 Email: <b>goswamimanish03252@gmail.com</b>
+  </div>
+</div>
 
 </body>
 </html>
